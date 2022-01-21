@@ -11,5 +11,5 @@ EJEMPLOS.
 -Una caverna.
 -Una montaña.
 
-ALGUNAS IMAGENES:
+IMAGEN:
 ![](https://i.pinimg.com/originals/07/b1/c5/07b1c51ddff37ff7fe6efcb3a131c9af.jpg)
