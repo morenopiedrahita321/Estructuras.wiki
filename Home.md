@@ -14,4 +14,4 @@ Las fuerzas que actúan sobre una estructura se denominan cargas y pueden ser de
 tipos: Fijas como el peso propio de un puente, que siempre actúa sobre los cuerpos; o variables,
 como el viento que no siempre actúa sobre los objetos.
 Las estructuras pueden ser naturales (creadas por la naturaleza como el esqueleto, las
-cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las viviendas, los
+cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las viviendas).
