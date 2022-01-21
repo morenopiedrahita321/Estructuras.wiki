@@ -24,7 +24,7 @@ muy gruesos, anchos y resistentes.
 Ejemplos: grandes presas, antiguas iglesias o puentes de piedra y
 grandes pilares o arcos, pirámides, acueductos, etc. 
 
-2) Estructuras laminares o de carcasa.
+### # 2) Estructuras laminares o de carcasa.
 Están constituidas por láminas o paneles resistentes y delgados
 formando carcasas, que envuelven y protegen las piezas internas
 del objeto. La resistencia de estas carcasas se consigue dándoles a
