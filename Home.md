@@ -15,3 +15,4 @@ tipos: Fijas como el peso propio de un puente, que siempre actúa sobre los cuer
 como el viento que no siempre actúa sobre los objetos.
 Las estructuras pueden ser naturales (creadas por la naturaleza como el esqueleto, las
 cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las viviendas, los
+![](https://github.com/morenopiedrahita321/Estructuras/blob/main/images.png)
