@@ -1,4 +1,4 @@
-### ESTRUCTURAS
+# ESTRUCTURAS
 Definición:
 ° Todos los cuerpos poseen algún tipo
 de estructura. Las estructuras se
