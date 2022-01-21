@@ -18,7 +18,8 @@ cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las vivi
 vehículos, las carreteras, los aviones, etc.).
 
 ### # Tipos De Estructuras:
-1) Estructuras masivas.
+
+### # 1) Estructuras masivas.
 Son estructuras muy pesadas y macizas, construidas con elementos
 muy gruesos, anchos y resistentes.
 Ejemplos: grandes presas, antiguas iglesias o puentes de piedra y
