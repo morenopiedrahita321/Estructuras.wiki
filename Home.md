@@ -17,3 +17,9 @@ Las estructuras pueden ser naturales (creadas por la naturaleza como el esquelet
 cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las viviendas, los
 vehículos, las carreteras, los aviones, etc.).
 
+### # Tipos De Estructuras:
+1) Estructuras masivas.
+Son estructuras muy pesadas y macizas, construidas con elementos
+muy gruesos, anchos y resistentes.
+Ejemplos: grandes presas, antiguas iglesias o puentes de piedra y
+grandes pilares o arcos, pirámides, acueductos, etc. 
